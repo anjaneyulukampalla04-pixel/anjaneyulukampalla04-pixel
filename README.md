@@ -1,403 +1,310 @@
-<!-- =========================================================
-     ANJANEYULU KAMPALLA | GITHUB PROFILE README
-     Profile: anjaneyulukampalla04-pixel
-     Design: Premium Green / Minimal / Engineering Portfolio
-========================================================== -->
+<!-- ============================================================
+     GITHUB PROFILE README
+     Name: Anjaneyulu Kampalla
+     Username: anjaneyulukampalla04-pixel
+     Theme: Emerald Green
+     ============================================================ -->
 
-<!-- ===================== 01 / HERO ===================== -->
+<!-- ======================== HERO BANNER ======================== -->
 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=240&section=header&text=Anjaneyulu%20Kampalla&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=60&descSize=15"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,45:047857,100:10b981&height=230&section=header&text=Anjaneyulu%20Kampalla&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Development&descAlignY=60&descSize=14"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:ecfdf5,50:a7f3d0,100:059669&height=240&section=header&text=Anjaneyulu%20Kampalla&fontSize=48&fontColor=064e3b&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=60&descSize=15"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:ecfdf5,45:a7f3d0,100:10b981&height=230&section=header&text=Anjaneyulu%20Kampalla&fontSize=48&fontColor=064e3b&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Development&descAlignY=60&descSize=14"
   />
-  <img
-    width="100%"
-    alt="Anjaneyulu Kampalla GitHub profile banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=240&section=header&text=Anjaneyulu%20Kampalla&fontSize=48&fontColor=ffffff"
+  <img width="100%" alt="Anjaneyulu Kampalla GitHub banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,45:047857,100:10b981&height=230&section=header&text=Anjaneyulu%20Kampalla&fontSize=48&fontColor=ffffff&fontAlignY=38"
   />
 </picture>
 
-<br/>
+<!-- ======================== INTRODUCTION ======================== -->
 
 <h1 align="center">
   Hey there, I'm Anjaneyulu Kampalla 👋
 </h1>
 
 <h3 align="center">
-  AI Engineer in Progress · Developer · Technology Enthusiast
+  AI & Machine Learning Enthusiast | Software Developer | Tech Explorer
 </h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Exploring+Multi-Agent+AI+%F0%9F%A7%A0;Engineering+Real-World+Solutions+%F0%9F%9A%80;Learning+%7C+Experimenting+%7C+Building;Turning+Ideas+Into+Working+Products"
-      alt="Animated introduction"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Multi-Agent+AI+Systems+%F0%9F%A7%A0;Developing+Machine+Learning+Solutions+%F0%9F%93%8A;Engineering+Secure+Applications+%F0%9F%94%90;Turning+Ideas+Into+Reality+%F0%9F%9A%80"
+      alt="Animated typing introduction"
     />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/anjaneyulukampalla04-pixel">
-    <img src="https://img.shields.io/github/followers/anjaneyulukampalla04-pixel?style=for-the-badge&logo=github&label=FOLLOWERS&color=10b981&labelColor=064e3b" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/anjaneyulukampalla04-pixel?style=for-the-badge&logo=github&label=Followers&color=10b981&labelColor=064e3b" alt="GitHub followers"/>
   </a>
-  <a href="https://github.com/anjaneyulukampalla04-pixel?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-14-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=064e3b" alt="Repositories"/>
+  <a href="https://img.shields.io/github/stars/anjaneyulukampalla04-pixel?style=for-the-badge&logo=github&label=Stars&color=10b981&labelColor=064e3b">
+    <img src="https://img.shields.io/github/stars/anjaneyulukampalla04-pixel?style=for-the-badge&logo=github&label=Stars&color=10b981&labelColor=064e3b" alt="GitHub stars"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=anjaneyulukampalla04-pixel&style=for-the-badge&color=10b981&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=anjaneyulukampalla04-pixel&style=for-the-badge&color=10b981&label=Profile+Views" alt="Profile views"/>
 </p>
 
 <p align="center">
-  <b>Think deeply. Build intelligently. Engineer responsibly.</b>
+  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-064e3b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Passion-Continuous%20Learning-047857?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Mindset-Build%20%26%20Innovate-10b981?style=flat-square"/>
 </p>
 
-<br/>
+<p align="center">
+  <b>Think Creatively. Code Intelligently. Build Meaningfully. 💚</b>
+</p>
 
 ---
 
-<!-- ===================== 02 / ABOUT ME ===================== -->
+<!-- ======================== ABOUT ME ======================== -->
 
-<h2 align="center">01 / ABOUT ME</h2>
-
-<h3 align="center">Curiosity drives innovation.</h3>
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <table width="100%" border="0">
-  <tr>
-    <td width="65%" valign="middle">
+<tr>
+<td width="65%" valign="middle">
 
-### Hey! I'm Anjaneyulu Kampalla.
+### Hello! I'm Anjaneyulu Kampalla 👋
 
-I'm a developer passionate about building intelligent applications, exploring emerging technologies, and solving real-world engineering problems.
+I'm a passionate technology enthusiast interested in Artificial Intelligence, Machine Learning, software development, and intelligent automation.
 
-My interests lie at the intersection of Artificial Intelligence, Machine Learning, software engineering, and system architecture.
+I enjoy transforming ideas into practical applications and exploring how emerging technologies can solve real-world problems.
 
-**What I'm passionate about:**
+**What I work on and explore:**
 
-- 🤖 Artificial Intelligence and Multi-Agent Systems
-- 🧠 LLM-powered applications and AI automation
-- 📊 Machine Learning and Predictive Analytics
-- 🏗️ System Architecture and Backend Engineering
-- 🔐 Secure Systems and Immutable Audit Logging
-- ☁️ Cloud Infrastructure and MLOps
-- 💻 Python and Full-Stack Development
+- 🤖 Artificial Intelligence & Multi-Agent Systems
+- 🧠 LLMs and AI-powered automation
+- 📊 Machine Learning & Predictive Analytics
+- 🐍 Python Development & Data Science
+- 🔐 Backend Engineering & Secure Systems
+- ☁️ Cloud Architecture & Infrastructure
+- 🚀 Building scalable software applications
 
-**What I'm working towards:**
+**Currently exploring:**
 
-Building a strong engineering foundation, understanding systems beyond the surface level, and developing practical solutions that create measurable value.
+- Multi-agent orchestration
+- Intelligent architecture automation
+- Machine Learning and MLOps
+- Secure and immutable data systems
 
-    </td>
+**My goal:** To build intelligent, reliable, and impactful software solutions while continuously improving my engineering skills.
 
-    <td width="35%" align="center" valign="middle">
+</td>
 
-      <img
-        src="https://github.com/anjaneyulukampalla04-pixel.png"
-        width="220"
-        alt="Anjaneyulu Kampalla"
-      />
+<td width="35%" align="center" valign="middle">
 
-      <br/><br/>
+<img
+  src="https://github.com/anjaneyulukampalla04-pixel.png"
+  width="220"
+  alt="Anjaneyulu Kampalla profile picture"
+/>
 
-      **Anjaneyulu Kampalla**
+<br/><br/>
 
-      <sub>Developer · AI Explorer · Builder</sub>
-
-      <br/><br/>
-
-      <a href="https://github.com/anjaneyulukampalla04-pixel">
-        <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-10b981?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-
-    </td>
-  </tr>
-</table>
+<strong>Anjaneyulu Kampalla</strong>
 
 <br/>
 
+<sub>Developer | AI Explorer | Innovator</sub>
+
+<br/><br/>
+
+<a href="https://github.com/anjaneyulukampalla04-pixel">
+  <img src="https://img.shields.io/badge/Explore%20GitHub-10b981?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
 ---
 
-<!-- ===================== 03 / TECH STACK ===================== -->
+<!-- ======================== TECH STACK ======================== -->
 
-<h2 align="center">02 / TECHNOLOGIES & TOOLS</h2>
-
-<h3 align="center">The tools behind my ideas.</h3>
+<h2 align="center">⚡ TECH STACK & TECHNOLOGIES</h2>
 
 <p align="center">
-  <b>Programming Languages</b>
+  <i>Tools and technologies I use and explore.</i>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css&perline=5" alt="Programming languages"/>
-</p>
+<h3 align="center">💻 Programming Languages</h3>
 
 <p align="center">
-  <b>AI / Machine Learning / Data Science</b>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css&perline=5" alt="Programming languages"/>
 </p>
+
+<h3 align="center">🤖 AI, Machine Learning & Data Science</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&perline=5" alt="AI and machine learning"/>
 </p>
 
-<p align="center">
-  <b>Frontend & Backend</b>
-</p>
+<h3 align="center">⚙️ Frontend & Backend</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,nestjs&perline=5" alt="Frontend and backend"/>
 </p>
 
-<p align="center">
-  <b>Databases & Infrastructure</b>
-</p>
+<h3 align="center">🗄️ Databases</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,docker,terraform,aws&perline=5" alt="Databases and infrastructure"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,prisma&perline=5" alt="Database technologies"/>
 </p>
+
+<h3 align="center">☁️ Cloud, DevOps & Tools</h3>
 
 <p align="center">
-  <b>Developer Tools</b>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,git,github,linux,vscode&perline=5" alt="Cloud and developer tools"/>
 </p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=5" alt="Developer tools"/>
-</p>
-
-<br/>
 
 ---
 
-<!-- ===================== 04 / PROJECTS ===================== -->
+<!-- ======================== PROJECTS ======================== -->
 
-<h2 align="center">03 / SELECTED ENGINEERING PROJECTS</h2>
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-<h3 align="center">Ideas transformed into working systems.</h3>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-
-### 🤖 AI Architecture Agent
-
-<p>
-  <img src="https://img.shields.io/badge/AI-Multi--Agent-10b981?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Domain-System%20Architecture-064e3b?style=flat-square"/>
+<p align="center">
+  <i>Selected projects showcasing my interests in AI, ML, and software engineering.</i>
 </p>
 
-An AI-powered architecture workspace designed to transform natural-language requirements into technical architecture, database schemas, API specifications, cost estimates, and infrastructure configurations.
+<table width="100%">
+<tr>
 
-**Technology areas:**
+<td width="50%" valign="top">
 
-- Python and FastAPI
-- React and React Flow
+<h3 align="center">🤖 AI Architecture Agent</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Multi--Agent-AI-10b981?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cloud-Architecture-064e3b?style=flat-square"/>
+</p>
+
+An AI-powered architecture workspace that transforms natural-language requirements into architecture diagrams, database schemas, API specifications, cost estimates, and infrastructure configurations.
+
+**Technologies:**
+- Python & FastAPI
+- React
 - Multi-Agent AI
-- LLM integration
-- AWS and Terraform
-- Vector databases
+- AWS & Terraform
+- Pinecone
 
 <p align="center">
   <a href="https://github.com/anjaneyulukampalla04-pixel/AI-Architecture-Agent">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-    </td>
+</td>
 
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### 🔐 Immutable Audit Logging Service
+<h3 align="center">🔐 Immutable Audit Logging Service</h3>
 
-<p>
-  <img src="https://img.shields.io/badge/Backend-Engineering-10b981?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Security-SHA--256-064e3b?style=flat-square"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Security-Backend-10b981?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SHA--256-Hash%20Chain-064e3b?style=flat-square"/>
 </p>
 
-An append-only audit logging service exploring tamper-evident records using cryptographic hash chaining and database-level immutability protections.
+An append-only audit logging service designed to make records tamper-evident through SHA-256 hash chaining and database-level immutability protections.
 
-**Technology areas:**
-
+**Technologies:**
 - TypeScript
 - NestJS
-- Prisma ORM
+- Prisma
 - PostgreSQL
-- SHA-256
 - Docker
 
 <p align="center">
   <a href="https://github.com/anjaneyulukampalla04-pixel/Immutable-Audit-Logging-Service">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-    </td>
-  </tr>
+</td>
+</tr>
 
-  <tr>
-    <td width="50%" valign="top">
+<tr>
 
-### 💳 Credit Card Fraud Detection
+<td width="50%" valign="top">
 
-<p>
+<h3 align="center">💳 Credit Card Fraud Detection</h3>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Machine-Learning-10b981?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Domain-Fraud%20Detection-064e3b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MLOps-Project-064e3b?style=flat-square"/>
 </p>
 
-A machine learning project focused on identifying fraudulent financial transactions through classification models and an interactive application.
+A machine learning application focused on identifying potentially fraudulent financial transactions using classification techniques.
 
-**Technology areas:**
-
+**Technologies:**
 - Python
-- Pandas and NumPy
+- Pandas & NumPy
 - Scikit-learn
-- Classification algorithms
 - Streamlit
 
 <p align="center">
   <a href="https://github.com/anjaneyulukampalla04-pixel/fraud-detection-mlops">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-    </td>
+</td>
 
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### 🐍 Python Application Collection
+<h3 align="center">🐍 Python Development Projects</h3>
 
-<p>
-  <img src="https://img.shields.io/badge/Language-Python-10b981?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Focus-Application%20Development-064e3b?style=flat-square"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Development-10b981?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Programming-Projects-064e3b?style=flat-square"/>
 </p>
 
 A collection of practical Python applications and programming exercises.
 
-**Project examples:**
-
+**Projects include:**
 - Contact Book
 - Password Generator
 - To-Do List
 
-Focused on strengthening programming fundamentals, application logic, and problem-solving.
+**Technologies:**
+- Python
+- File Handling
+- Programming Fundamentals
 
 <p align="center">
   <a href="https://github.com/anjaneyulukampalla04-pixel/CODSOFT-">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-10b981?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <p align="center">
+  <a href="https://github.com/anjaneyulukampalla04-pixel/mlds">
+    <img src="https://img.shields.io/badge/Machine%20Learning%20Projects-047857?style=for-the-badge&logo=python&logoColor=white"/>
+  </a>
   <a href="https://github.com/anjaneyulukampalla04-pixel?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20ALL%2014%20REPOSITORIES-047857?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-064e3b?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
-<br/>
-
 ---
 
-<!-- ===================== 05 / HOW I APPROACH ENGINEERING ===================== -->
+<!-- ======================== GITHUB STATISTICS ======================== -->
 
-<h2 align="center">04 / HOW I APPROACH ENGINEERING</h2>
-
-<h3 align="center">A problem-first approach to building things.</h3>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <p align="center">
-  I believe the most valuable engineering skill is the ability to approach unfamiliar problems systematically.
+  <i>My coding journey, development activity, and open-source contributions.</i>
 </p>
-
-<p align="center">
-  Rather than immediately jumping into code, I prefer understanding the problem, identifying constraints, exploring possible solutions, and building something that is reliable and maintainable.
-</p>
-
-<h3 align="center">My preferred learning and development cycle</h3>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=10B981&center=true&vCenter=true&width=800&lines=01.+UNDERSTAND+THE+PROBLEM;02.+RESEARCH+AND+EXPLORE;03.+DESIGN+THE+SOLUTION;04.+BUILD+AND+IMPLEMENT;05.+TEST+AND+VALIDATE;06.+REFLECT+AND+IMPROVE;REPEAT.+LEARN.+ENGINEER."
-    alt="Engineering development cycle"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,50:047857,100:10b981&height=3&section=header"
-    width="80%"
-    alt="Green divider"
-  />
-</p>
-
-<h3 align="center">My Engineering Principles</h3>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-
-**01 / Understand Before Implementing**
-
-Understand the actual problem, requirements, constraints, and expected outcomes before choosing a solution.
-
-    </td>
-    <td width="50%" valign="top">
-
-**02 / Simplicity Over Complexity**
-
-Prefer straightforward, understandable solutions over unnecessary abstractions and complexity.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-**03 / Design for Reliability**
-
-Think about edge cases, failure scenarios, data integrity, and security from the beginning.
-
-    </td>
-    <td width="50%" valign="top">
-
-**04 / Build Incrementally**
-
-Break large problems into smaller components, implement progressively, and validate each stage.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-**05 / Learn Through Experimentation**
-
-Explore unfamiliar technologies, build prototypes, evaluate trade-offs, and learn from mistakes.
-
-    </td>
-    <td width="50%" valign="top">
-
-**06 / Continuous Improvement**
-
-Review decisions, improve code quality, document important ideas, and refine existing solutions.
-
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b>My engineering mindset: Understand → Design → Build → Validate → Improve.</b>
-</p>
-
-<br/>
-
----
-
-<!-- ===================== 06 / GITHUB STATISTICS ===================== -->
-
-<h2 align="center">05 / GITHUB STATISTICS</h2>
-
-<h3 align="center">Consistency creates progress.</h3>
 
 <p align="center">
   <img
@@ -408,21 +315,21 @@ Review decisions, improve code quality, document important ideas, and refine exi
   <img
     width="49%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjaneyulukampalla04-pixel&layout=compact&hide_border=true&bg_color=00000000&title_color=10b981&text_color=9ca3af"
-    alt="Top programming languages"
+    alt="Most used programming languages"
   />
 </p>
 
-<h3 align="center">🔥 Contribution Streak</h3>
+<h3 align="center">🔥 GITHUB CONTRIBUTION STREAK</h3>
 
 <p align="center">
   <img
     width="75%"
     src="https://streak-stats.demolab.com?user=anjaneyulukampalla04-pixel&theme=transparent&hide_border=true&background=00000000&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=9CA3AF"
-    alt="GitHub streak statistics"
+    alt="GitHub contribution streak"
   />
 </p>
 
-<h3 align="center">📈 Contribution Activity</h3>
+<h3 align="center">📈 GITHUB ACTIVITY GRAPH</h3>
 
 <p align="center">
   <img
@@ -432,15 +339,15 @@ Review decisions, improve code quality, document important ideas, and refine exi
   />
 </p>
 
-<br/>
-
 ---
 
-<!-- ===================== 07 / CONTRIBUTION SNAKE ===================== -->
+<!-- ======================== CONTRIBUTION SNAKE ======================== -->
 
-<h2 align="center">06 / CONTRIBUTION SNAKE</h2>
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
-<h3 align="center">Every contribution tells a story. 🐍</h3>
+<p align="center">
+  <i>Every contribution is another step forward in my coding journey!</i>
+</p>
 
 <p align="center">
   <picture>
@@ -454,22 +361,22 @@ Review decisions, improve code quality, document important ideas, and refine exi
     />
     <img
       src="https://raw.githubusercontent.com/anjaneyulukampalla04-pixel/anjaneyulukampalla04-pixel/output/github-contribution-grid-snake.svg"
-      alt="GitHub contribution snake animation"
+      alt="GitHub contribution snake"
       width="100%"
     />
   </picture>
 </p>
 
 <!--
-===========================================================
-             GITHUB CONTRIBUTION SNAKE ACTION
-===========================================================
+=============================================================
+                 GITHUB ACTION CONFIGURATION
+=============================================================
 
-Create this file:
+Create the following file:
 
 .github/workflows/snake.yml
 
-Add the following workflow:
+Paste this workflow:
 
 name: Generate Contribution Snake
 
@@ -489,7 +396,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake Animation
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -497,7 +404,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Deploy Snake Animation
+      - name: Deploy contribution snake
         uses: crazy-max/ghaction-github-pages@v3.2.0
         with:
           target_branch: output
@@ -505,88 +412,81 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-SETUP INSTRUCTIONS:
-
+SETUP:
 1. Create .github/workflows/snake.yml.
-2. Paste the workflow above.
-3. Enable GitHub Actions in repository settings.
-4. Allow GitHub Actions to write repository contents.
-5. Run the workflow manually for the first time.
-6. Verify that the output branch contains both SVG files.
+2. Add the workflow above.
+3. Enable GitHub Actions.
+4. Enable read/write repository permissions.
+5. Run the workflow manually.
+6. Verify that the output branch contains the SVG files.
 
-===========================================================
+=============================================================
 -->
-
-<br/>
 
 ---
 
-<!-- ===================== 08 / CONNECT ===================== -->
+<!-- ======================== CONNECT ======================== -->
 
-<h2 align="center">07 / LET'S CONNECT</h2>
-
-<h3 align="center">Good ideas become better through collaboration.</h3>
+<h2 align="center">🌐 LET'S CONNECT</h2>
 
 <p align="center">
-  I'm always interested in connecting with developers, exchanging knowledge, discussing technology, and collaborating on meaningful projects.
+  <i>
+    Interested in technology, collaboration, AI, or building something innovative?
+    Let's connect!
+  </i>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anjaneyulu-kampalla">
     <img
-      src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"
     />
   </a>
-
   <a href="mailto:anjaneyulukampalla04@gmail.com">
     <img
-      src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Email"
     />
   </a>
-
   <a href="https://github.com/anjaneyulukampalla04-pixel">
     <img
-      src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white"
+      src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"
       alt="GitHub"
     />
   </a>
 </p>
 
-<br/>
-
 ---
 
-<!-- ===================== 09 / FOOTER ===================== -->
+<!-- ======================== CLOSING ======================== -->
 
-<h2 align="center">BUILD. LEARN. INNOVATE. REPEAT. 💚</h2>
+<h2 align="center">💚 THANK YOU FOR VISITING!</h2>
 
 <p align="center">
-  <i>
-    "Great engineering is not just about writing code.
-    It's about understanding problems and creating meaningful solutions."
-  </i>
+  <b>Keep Learning. Keep Building. Keep Innovating.</b>
 </p>
 
 <p align="center">
-  <b>Thank you for visiting my GitHub profile!</b>
+  <i>"Great things are built one line of code at a time."</i>
 </p>
 
 <p align="center">
-  ⭐ If you find something interesting, feel free to explore and star my repositories.
+  ⭐ If you find my projects interesting, consider giving them a star!
 </p>
 
 <p align="center">
-  <sub>Designed and maintained with 💚 by Anjaneyulu Kampalla</sub>
+  <sub>Designed with 💚 by Anjaneyulu Kampalla</sub>
 </p>
+
+<!-- ======================== WAVING FOOTER ======================== -->
 
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=140&section=footer&animation=twinkling"
-    alt="Green waving footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,45:047857,100:10b981&height=130&section=footer&animation=twinkling"
+    alt="Emerald green waving footer"
   />
 </p>
 
-<!-- ===================== END ===================== -->
+<!-- END OF README -->
